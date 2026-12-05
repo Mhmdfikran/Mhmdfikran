@@ -2,7 +2,7 @@
   <a href="https://fikran.dev/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-      <img src="assets/hero-light.svg" width="880" alt="Mohammad Fikran. AI engineer and full-stack developer in Bekasi, Indonesia. Three red lines run from the name to the brands he founded: FikranDev, Dalekta, and Markers.">
+      <img src="assets/hero-light.svg" width="880" alt="Mohammad Fikran. AI engineer and full-stack developer in Bekasi, Indonesia. A typed line says what he builds: AI agents, automations, and web apps.">
     </picture>
   </a>
 </p>
