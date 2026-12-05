@@ -1,77 +1,109 @@
-<h1 align="center">Mohammad Fikran</h1>
-
-<p align="center">
-  <strong>AI Engineering · Full-Stack Development · Conversion Tracking</strong>
-</p>
-
-<p align="center">
+<p>
   <a href="https://fikran.dev/">
-    <img src="assets/fikrandev-motion.gif" width="820" alt="FikranDev logo with animated AI engineering and automation elements">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+      <img src="assets/hero-light.svg" width="880" alt="Mohammad Fikran. AI engineer and full-stack developer in Bekasi, Indonesia. Three red lines run from the name to the brands he founded: FikranDev, Dalekta, and Markers.">
+    </picture>
   </a>
 </p>
 
-<p align="center">
-  AI engineer and full-stack developer based in Bekasi, Indonesia.<br>
-  I build AI agents, automate business workflows, and connect marketing data to sales.<br>
-  Founder of <a href="https://dalekta.id/">Dalekta</a> · AI Club Bekasi organizer
-</p>
+I build AI agents, automate business workflows, and connect marketing data to sales.<br/>
+I founded [FikranDev](https://fikran.dev/), [Dalekta](https://dalekta.id/), and [Markers](https://markers.id/), and I organize **AI Club Bekasi**.<br/>
+My work starts with the process a team needs to run. Then I build the app, the agent, and the integrations around it.
 
-<p align="center">
-  <a href="https://fikran.dev/">Website</a> ·
-  <a href="https://dalekta.id/">Dalekta</a> ·
-  <a href="https://github.com/Mhmdfikran">GitHub</a> ·
-  <a href="https://www.instagram.com/mhmdfikrann/">Instagram</a>
-</p>
+<table>
+  <tr>
+    <td><b>Founder</b></td>
+    <td><a href="https://fikran.dev/">fikran.dev</a>&nbsp;· <a href="https://dalekta.id/">dalekta.id</a>&nbsp;· <a href="https://markers.id/">markers.id</a></td>
+  </tr>
+  <tr>
+    <td><b>Community</b></td>
+    <td><a href="https://aiclub.id/">AI Club Indonesia</a>&nbsp;· Head of Branch, Bekasi</td>
+  </tr>
+</table>
 
----
+[fikran.dev](https://fikran.dev/) · [Instagram](https://www.instagram.com/mhmdfikrann/) · [Threads](https://www.threads.com/@mhmdfikrann)
 
-## What I Build · Fokus
+[![based in](https://img.shields.io/badge/based%20in-Bekasi-e05252?style=flat-square&labelColor=171010)](https://fikran.dev/)
+[![focus](https://img.shields.io/badge/focus-AI%20engineering-e05252?style=flat-square&labelColor=171010)](https://fikran.dev/)
+[![community](https://img.shields.io/badge/AI%20Club-Bekasi-e05252?style=flat-square&labelColor=171010)](https://aiclub.id/)
 
-My work starts with the process a team needs to run: answering customers, following up leads, moving data between tools, or understanding where a sale came from. I build the application, agent, and integrations around that process.
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/label-founded-dark.svg">
+    <img src="assets/label-founded-light.svg" height="44" alt="What I founded">
+  </picture>
+</h3>
 
-- **AI agents:** business-aware assistants for customer conversations, FAQs, and lead qualification, with clear instructions and human handoff
-- **Automation:** connected workflows for follow-ups, reporting, and repetitive operational tasks
-- **Web applications:** websites, dashboards, internal portals, and API integrations
-- **Technical marketing:** landing pages, conversion tracking, attribution, and campaign measurement
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/founders-dark.svg">
+  <img src="assets/founders-light.svg" width="880" alt="Three cards. FikranDev, an AI engineering studio: custom apps, AI agents, and automation, built around how a business already works. Dalekta, ad-to-WhatsApp tracking: follows each ad click to the WhatsApp sale and sends the result back to Meta CAPI. Markers, a growth marketing agency: Make Your Mark. Brand, ads, and tracking, from a partner that grows with you.">
+</picture>
 
-## Featured Product · Produk
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dalekta-dark.svg">
+  <img src="assets/dalekta-light.svg" width="880" alt="Dalekta trail. A red dotted line runs through five stops: ad click, landing page, WhatsApp chat, qualified, and closing. From the closing, a short trail goes back to a Meta CAPI event.">
+</picture>
 
-### [Dalekta](https://dalekta.id/)
-
-<p align="center">
-  <a href="https://dalekta.id/">
-    <img src="assets/dalekta-motion.gif" width="820" alt="Dalekta logo surrounded by animated conversion-tracking signals">
-  </a>
-</p>
-
-**Follow the journey from an ad click to a WhatsApp sale.**
-
-Dalekta connects campaign sources, WhatsApp leads, funnel stages, and recorded sales value so marketing and sales can work from the same data.
-
-- Preserves available UTM parameters and click IDs through the landing-page journey
-- Connects tracked WhatsApp conversations to their campaign source
+- Keeps available UTM parameters and click IDs (`utm`, `fbclid`) through the landing page
+- Connects tracked WhatsApp chats (CTWA and LPWA) to their campaign source
 - Records lead progress through qualification, follow-up, and closing
-- Reports recorded revenue alongside campaign and lead data
-- Sends mapped conversion events through Meta Conversions API when the required configuration is active
-- Supports WhatsApp AI agents with product knowledge, workspace-controlled memory, and human takeover
+- Sends mapped conversion events to Meta Conversions API when the configuration is active
 
-[Explore Dalekta →](https://dalekta.id/)
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/label-build-dark.svg">
+    <img src="assets/label-build-light.svg" height="44" alt="What I build">
+  </picture>
+</h3>
 
-## Independent Work · FikranDev
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[FikranDev](https://fikran.dev/) is where I build custom applications, AI agents, and automation for businesses. Projects can cover a complete workflow or a focused piece, such as an internal dashboard, an API integration, or a tracking implementation.
+**AI agents**<br/>
+Assistants that know the business. They answer customers and FAQs, qualify leads, and hand off to a human.
 
-AI engineering is my main focus. Web development and digital marketing support the work when the problem calls for them.
+</td>
+<td width="50%" valign="top">
 
-## Tools & Systems · Teknologi
+**Automation**<br/>
+Connected workflows for follow-ups, reports, and repetitive operational tasks.
 
-`AI Agents` `API Integrations` `Webhooks` `WhatsApp Workflows`  
-`Meta Conversions API` `Meta Ads` `Google Ads` `UTM & Click-ID Tracking`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## Community · Komunitas
+**Web applications**<br/>
+Websites, dashboards, internal portals, and API integrations.
 
-I organize **AI Club Bekasi**, alongside my product and engineering work.
+</td>
+<td width="50%" valign="top">
 
-## Connect · Terhubung
+**Technical marketing**<br/>
+Landing pages, conversion tracking, attribution, and campaign measurement.
 
-For project discussions and collaboration, visit [fikran.dev](https://fikran.dev/). You can also find me on [Instagram](https://www.instagram.com/mhmdfikrann/) and [Threads](https://www.threads.com/@mhmdfikrann).
+</td>
+</tr>
+</table>
+
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/label-tools-dark.svg">
+    <img src="assets/label-tools-light.svg" height="44" alt="Tools">
+  </picture>
+</h3>
+
+`Claude Code` `Codex` `n8n` `AI agents` `API integrations` `Webhooks` `WhatsApp workflows`<br/>
+`Meta Conversions API` `Meta Ads` `Google Ads` `TikTok Ads` `UTM & click-ID tracking`
+
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/label-talk-dark.svg">
+    <img src="assets/label-talk-light.svg" height="44" alt="Let's talk">
+  </picture>
+</h3>
+
+For project discussions and collaboration, visit [fikran.dev](https://fikran.dev/).<br/>
+You can also find me on [Instagram](https://www.instagram.com/mhmdfikrann/) and [Threads](https://www.threads.com/@mhmdfikrann).
